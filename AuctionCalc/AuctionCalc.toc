@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Auction Calc
+## Notes: A lightweight auction gross and net proceeds calculator.
+## Author: Personal
+## Version: 1.0.2
+## SavedVariables: AuctionCalcDB
+
+AuctionCalc.lua
